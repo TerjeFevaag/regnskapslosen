@@ -25,7 +25,7 @@ export const metadata: Metadata = {
     template: "%s | Regnskapslosen AS",
   },
   description:
-    "Profesjonell regnskapsfører for bedrifter i hele Norge. Fast kontaktperson, regnskap, lønn, digitalisering og rådgiving i Tripletex.",
+    "Profesjonell regnskapsfører og autorisert regnskapskontor for bedrifter i hele Norge. Fast kontaktperson, regnskap, lønn og rådgiving i Tripletex.",
   alternates: { canonical: "/" },
   applicationName: "Regnskapslosen",
   icons: { icon: "/brand/mark.webp", apple: "/brand/mark.webp" },

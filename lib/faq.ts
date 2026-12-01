@@ -4,11 +4,11 @@ import type { Faq } from "./services";
 export const HOME_FAQS: Faq[] = [
   {
     q: "Hva er forskjellen på regnskapsfører og revisor?",
-    a: "En regnskapsfører fører det løpende regnskapet: bokføring, lønn, mva og årsoppgjør. En revisor kontrollerer regnskapet i ettertid og bekrefter at det er riktig. De fleste små og mellomstore bedrifter trenger regnskapsfører, men ikke revisor. Revisjonsplikten inntrer først ved en viss størrelse.",
+    a: "En regnskapsfører fører det løpende regnskapet: bokføring, lønn, mva og årsoppgjør. Et autorisert regnskapskontor som Regnskapslosen ansetter statsautoriserte regnskapsførere og er underlagt tilsyn. En revisor kontrollerer regnskapet i ettertid og bekrefter at det er riktig. De fleste små og mellomstore bedrifter trenger regnskapsfører, men ikke revisor – revisjonsplikten inntrer først ved en viss størrelse.",
   },
   {
     q: "Hvem hjelper dere?",
-    a: "Små og mellomstore bedrifter over hele landet, alt fra enkeltpersonforetak til større aksjeselskaper. Vi holder til i Kristiansund, men jobber digitalt og hjelper bedrifter uansett hvor du er. Vi hjelper også deg som skal starte ny virksomhet.",
+    a: "Vi er et autorisert regnskapskontor i Kristiansund som hjelper små og mellomstore bedrifter over hele landet, alt fra enkeltpersonforetak til større aksjeselskaper. Vi jobber digitalt og hjelper bedrifter uansett hvor du er. Vi hjelper også deg som skal starte ny virksomhet.",
     link: { text: "Ta kontakt →", href: "/kontakt" },
   },
   {
