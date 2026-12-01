@@ -18,6 +18,12 @@ const nextConfig: NextConfig = {
   },
   async redirects() {
     return [
+      {
+        source: "/:path*",
+        has: [{ type: "host", value: "www.regnskapslosen.no" }],
+        destination: "https://regnskapslosen.no/:path*",
+        permanent: true,
+      },
       { source: "/personvernerklaering", destination: "/personvern", permanent: true },
     ];
   },
