@@ -27,7 +27,7 @@ export const SERVICES: Service[] = [
     shortTitle: "Regnskap",
     text: "Du skal ikke bruke en dag mer enn nødvendig på regnskapet. Vi tar alt det løpende – og sier fra hvis noe krever din oppmerksomhet.",
     metaDescription:
-      "Komplett regnskapsføring og lønnskjøring i Tripletex for bedrifter i hele Norge. Fast kontaktperson tar seg av alt fra bilag til årsregnskap.",
+      "Komplett regnskapsføring og lønnskjøring i Kristiansund og hele Norge. Fast kontaktperson tar seg av alt fra bilag til årsregnskap — i Tripletex.",
     intro: [
       "Mange bedriftseiere bruker mer tid enn de burde på regnskapet – eller oppdager for sent at noe er feil. Forsinkede bilag, glemt mva-melding og et regnskap som ikke stemmer skaper stress og kan koste penger.",
       "Vi tar over det løpende arbeidet: bokføring, lønnskjøring, mva-meldinger og årsoppgjør. Du får en fast kontaktperson som kjenner virksomheten din, og tilgang til egne tall i Tripletex når du vil.",
