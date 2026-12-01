@@ -78,6 +78,7 @@ export const SERVICES: Service[] = [
       { q: "Kan vi koble nettbutikken vår til Tripletex?", a: "Tripletex har integrasjoner mot blant annet WooCommerce, Shopify og flere faktureringssystemer. Vi hjelper deg å sette opp koblingen og teste at tallene stemmer." },
       { q: "Hva koster det å bytte regnskapssystem?", a: "Tripletex-lisensen er rimelig, og byttet er gratis. Overgangen er enklere enn mange tror — vi setter det opp og viser deg det nødvendige, slik at du ikke mister historikk og at driften ikke stopper opp." },
       { q: "Hvem eier dataene i systemet?", a: "Det gjør du. Tripletex er et norsk system med servere i Norge, og dataene dine tilhører deg, ikke systemleverandøren eller oss." },
+      { q: "Holder dere til i Kristiansund, eller jobber dere over hele landet?", a: "Vi holder til på Storgata 2 i Kristiansund, men jobber digitalt med bedrifter i hele landet. Med Tripletex og digital bilagsflyt er det ingen praktisk forskjell om du er i Kristiansund, Trondheim eller Oslo — du har samme faste kontaktperson og samme tilgang til tallene dine uansett." },
     ],
   },
   {
@@ -105,6 +106,7 @@ export const SERVICES: Service[] = [
       { q: "Hva bør vi ha klart til årsoppgjøret?", a: "Alle bilag bokført og avstemt, banken kontrollert, utestående fakturaer avklart og eventuelle lønn- og feriepengeposter på plass. Vi sender deg en sjekkliste i god tid." },
       { q: "Hva gjør vi hvis vi ansetter noen for første gang?", a: "Du blir arbeidsgiverpliktig med A-melding, feriepenger, yrkesskadeforsikring og eventuelt pensjon (OTP). Vi hjelper deg å sette opp alt riktig fra start." },
       { q: "Kan dere overta rutinene fra en regnskapsfører vi bytter fra?", a: "Ja. Vi innhenter informasjon fra den tidligere regnskapsføreren, går gjennom status og sørger for en smidig overgang uten hull i historikken." },
+      { q: "Holder dere til i Kristiansund, eller jobber dere over hele landet?", a: "Vi holder til på Storgata 2 i Kristiansund, men jobber digitalt med bedrifter i hele landet. Med Tripletex og digital bilagsflyt er det ingen praktisk forskjell om du er i Kristiansund, Trondheim eller Oslo — du har samme faste kontaktperson og samme tilgang til tallene dine uansett." },
     ],
   },
   {
@@ -132,6 +134,7 @@ export const SERVICES: Service[] = [
       { q: "Kan jeg omdanne ENK til AS uten å skatte av det?", a: "Ja, skattefri omdanning er mulig hvis du gjør det etter reglene. Det innebærer at alle eiendeler og gjeld overføres til AS-et til skattemessige verdier. Vi hjelper deg gjennom prosessen." },
       { q: "Hva er forskjellen på lønn og utbytte fra AS-et?", a: "Lønn er fradragsberettiget i selskapet og gir deg pensjonsopptjening, men belastes trygdeavgift. Utbytte beskattes som kapitalinntekt uten trygdeavgift, men er ikke fradragsberettiget. Den beste kombinasjonen avhenger av din situasjon." },
       { q: "Kan jeg starte et AS alene?", a: "Ja, du kan stifte et AS alene som enestyre og eneaksjonær. Du trenger ikke partnere." },
+      { q: "Holder dere til i Kristiansund, eller jobber dere over hele landet?", a: "Vi holder til på Storgata 2 i Kristiansund, men jobber digitalt med bedrifter i hele landet. Med Tripletex og digital bilagsflyt er det ingen praktisk forskjell om du er i Kristiansund, Trondheim eller Oslo — du har samme faste kontaktperson og samme tilgang til tallene dine uansett." },
     ],
   },
   {
@@ -160,6 +163,7 @@ export const SERVICES: Service[] = [
       { q: "Kan dere hjelpe oss å forstå hvorfor lønnsomheten har falt?", a: "Ja. Vi går gjennom tallene, skiller mellom volum, margin og kostnad, og finner ut hva som faktisk driver endringen. Det er en av de mest verdifulle tingene vi kan gjøre for en bedrift." },
       { q: "Hvem bør eie budsjettprosessen?", a: "Budsjettet bør utarbeides av deg som kjenner driften. Vi bidrar med strukturen, tallgrunnlaget og kvalitetssikrer at det er realistisk og kan brukes til løpende oppfølging." },
       { q: "Hvor ofte bør vi ha økonomirapport?", a: "Det avhenger av størrelse og tempo i bedriften. Mange har nytte av månedlig rapport; kvartalsvis passer for roligere virksomheter. Vi tilpasser det til ditt behov." },
+      { q: "Holder dere til i Kristiansund, eller jobber dere over hele landet?", a: "Vi holder til på Storgata 2 i Kristiansund, men jobber digitalt med bedrifter i hele landet. Med Tripletex og digital bilagsflyt er det ingen praktisk forskjell om du er i Kristiansund, Trondheim eller Oslo — du har samme faste kontaktperson og samme tilgang til tallene dine uansett." },
     ],
   },
   {
@@ -187,6 +191,7 @@ export const SERVICES: Service[] = [
       { q: "Hva betyr det at bedriften er lønnsom men ikke har penger?", a: "Resultatet og likviditeten er to forskjellige ting. Bedriften kan vise overskudd mens pengene er bundet i varelager, utestående fakturaer eller avdrag på lån. Vi hjelper deg forstå sammenhengen og planlegge deretter." },
       { q: "Hva bør jeg tenke på hvis jeg vil selge bedriften en dag?", a: "Det er lurt å begynne tidlig. Kjøpere ser på struktur, historikk og lønnsomhet over tid. Vi kan hjelpe deg sette bedriften i stand for salg og gi deg et realistisk bilde av verdien." },
       { q: "Hva er forskjellen på rådgiving og controller-tjeneste?", a: "Controller handler om løpende oppfølging av tall gjennom året. Rådgiving er mer situasjonsbestemt: en beslutning du skal ta, en problemstilling du vil forstå, eller et spørsmål du ikke finner svaret på andre steder.", link: { text: "Les mer om controller-tjenesten →", href: "/tjenester/controller" } },
+      { q: "Holder dere til i Kristiansund, eller jobber dere over hele landet?", a: "Vi holder til på Storgata 2 i Kristiansund, men jobber digitalt med bedrifter i hele landet. Med Tripletex og digital bilagsflyt er det ingen praktisk forskjell om du er i Kristiansund, Trondheim eller Oslo — du har samme faste kontaktperson og samme tilgang til tallene dine uansett." },
     ],
   },
 ];
