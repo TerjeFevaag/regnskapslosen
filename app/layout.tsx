@@ -21,11 +21,11 @@ const body = Source_Sans_3({
 export const metadata: Metadata = {
   metadataBase: new URL(SITE.url),
   title: {
-    default: "Autorisert regnskapskontor – hele Norge | Regnskapslosen AS",
+    default: "Regnskapsfører for bedrifter i hele Norge | Regnskapslosen AS",
     template: "%s | Regnskapslosen AS",
   },
   description:
-    "Autorisert regnskapskontor i Kristiansund som betjener bedrifter i hele Norge. Fast kontaktperson, regnskap, lønn, digitalisering og rådgiving i Tripletex.",
+    "Profesjonell regnskapsfører for bedrifter i hele Norge. Fast kontaktperson, regnskap, lønn, digitalisering og rådgiving i Tripletex.",
   alternates: { canonical: "/" },
   applicationName: "Regnskapslosen",
   icons: { icon: "/brand/mark.webp", apple: "/brand/mark.webp" },

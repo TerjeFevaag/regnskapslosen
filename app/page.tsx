@@ -20,7 +20,7 @@ export default function Home() {
           <div>
             <Eyebrow>Personlig regnskapshjelp, én til én</Eyebrow>
             <h1 className="rise text-4xl sm:text-5xl lg:text-[3.3rem]">
-              Autorisert regnskapskontor for bedrifter i hele Norge
+              Autorisert regnskapsfører for bedrifter i hele Norge
             </h1>
             <p className="rise rise-2 mt-6 max-w-xl text-lg text-muted">
               Profesjonell bistand innen regnskap, lønn og økonomistyring for
