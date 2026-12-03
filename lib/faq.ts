@@ -30,6 +30,10 @@ export const HOME_FAQS: Faq[] = [
     link: { text: "Les mer om selskapsetablering →", href: "/tjenester/selskapsetablering" },
   },
   {
+    q: "Hjelper dere med purring på ubetalte fakturaer?",
+    a: "Ja, vi hjelper med oppfølging av utestående fordringer og sender purringer på vegne av bedriften din. God fakturastyring er en del av den løpende regnskapsføringen og bidrar til bedre likviditet og kontroll.",
+  },
+  {
     q: "Hvor holder dere til?",
     a: "Vi sitter i Storgata 2 i sentrum av Kristiansund, og du er velkommen innom i åpningstiden. Vi jobber digitalt og betjener bedrifter i hele Norge.",
   },
