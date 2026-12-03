@@ -87,7 +87,7 @@ export default async function ServicePage({ params }: Props) {
           <aside>
             <Photo
               name={person.image}
-              alt={`Portrett av ${person.name}`}
+              alt={`Portrett av ${person.name}, ${person.role.toLowerCase()}`}
               shape="soft"
               position="center 25%"
               sizes="(min-width: 1024px) 35vw, 100vw"
