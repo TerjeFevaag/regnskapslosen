@@ -25,6 +25,13 @@ const nextConfig: NextConfig = {
         destination: "https://regnskapslosen.no/:path*",
         permanent: true,
       },
+      {
+        source: "/:path*",
+        has: [{ type: "host", value: "regnskapslosen.vercel.app" }],
+        destination: "https://regnskapslosen.no/:path*",
+        permanent: true,
+      },
+      { source: "/favicon.ico", destination: "/brand/mark.webp", permanent: false },
       { source: "/personvernerklaering", destination: "/personvern", permanent: true },
     ];
   },
