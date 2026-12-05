@@ -59,7 +59,7 @@ export default function Home() {
         <Container>
           <SectionHeading
             eyebrow="Tjenester"
-            title="Regnskapstjenester for små og store bedrifter"
+            title="Regnskapskontor for små og store bedrifter"
             intro="Fra daglig bokføring til rådgiving og digitalisering. Vi hjelper alt fra enkeltpersonforetak til større aksjeselskaper."
           />
           <div className="mt-12">
