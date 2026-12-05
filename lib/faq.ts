@@ -22,7 +22,7 @@ export const HOME_FAQS: Faq[] = [
   },
   {
     q: "Hvordan kommer jeg i gang?",
-    a: "Ta kontakt på telefon, e-post eller via skjemaet. Vi tar en uforpliktende prat om hva bedriften din trenger, og avtaler oppstart.",
+    a: "Ta kontakt på telefon, e-post eller via skjemaet. Vi tar en uforpliktende prat om hva bedriften din trenger og avtaler oppstart.",
   },
   {
     q: "Kan dere hjelpe meg å starte eget selskap?",
@@ -35,6 +35,6 @@ export const HOME_FAQS: Faq[] = [
   },
   {
     q: "Hvor holder dere til?",
-    a: "Vi sitter i Storgata 2 i sentrum av Kristiansund, og du er velkommen innom i åpningstiden. Vi jobber digitalt og betjener bedrifter i hele Norge.",
+    a: "Vi sitter i Storgata 2 i sentrum av Kristiansund og du er velkommen innom i åpningstiden. Vi jobber digitalt og betjener bedrifter i hele Norge.",
   },
 ];

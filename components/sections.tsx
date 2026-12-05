@@ -43,11 +43,11 @@ const TRIPLETEX_POINTS = [
   },
   {
     title: "Sanntidsoversikt",
-    text: "Du ser tallene når du vil, og vi følger dem opp sammen med deg.",
+    text: "Du ser tallene når du vil og vi følger dem opp sammen med deg.",
   },
   {
     title: "Support inkludert",
-    text: "Hjelp fra Tripletex når du trenger det, og fra oss som kjenner din bedrift.",
+    text: "Hjelp fra Tripletex når du trenger det og fra oss som kjenner din bedrift.",
   },
 ];
 
@@ -243,8 +243,8 @@ export function OneToOne() {
           </h2>
           <p className="mt-5 text-lg text-muted">
             Hos oss møter du ikke bare et system, men et lite team som kjenner
-            virksomheten din. Vi bryr oss om at du skal lykkes, og at du
-            forstår økonomien din.
+            virksomheten din. Vi bryr oss om at du lykkes og forstår
+            økonomien din.
           </p>
           <ul className="mt-6 space-y-3 text-lg">
             {points.map((p) => (
