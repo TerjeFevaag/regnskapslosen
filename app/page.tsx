@@ -25,9 +25,10 @@ export default function Home() {
             <p className="rise rise-2 mt-6 max-w-xl text-lg text-muted">
               Vi er et autorisert regnskapskontor med profesjonell bistand
               innen regnskap, lønn og økonomistyring for små og mellomstore
-              bedrifter. Vi jobber digitalt i Tripletex og betjener kunder over
-              hele landet. Du får en fast kontaktperson som kjenner
-              virksomheten din, og som tar seg tid til deg.
+              bedrifter. Våre regnskapsførere holder til i Kristiansund og
+              betjener kunder digitalt over hele landet. Du får en fast
+              kontaktperson som kjenner virksomheten din, og som tar seg tid
+              til deg.
             </p>
             <div className="rise rise-2 mt-9 flex flex-wrap gap-4">
               <Button href="/kontakt">Ta kontakt</Button>
