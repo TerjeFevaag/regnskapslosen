@@ -27,8 +27,8 @@ export default function Home() {
               innen regnskap, lønn og økonomistyring for små og mellomstore
               bedrifter. Våre regnskapsførere holder til i Kristiansund og
               betjener kunder digitalt over hele landet. Du får en fast
-              kontaktperson som kjenner virksomheten din, og som tar seg tid
-              til deg.
+              kontaktperson som kjenner virksomheten din og tar seg tid til
+              deg.
             </p>
             <div className="rise rise-2 mt-9 flex flex-wrap gap-4">
               <Button href="/kontakt">Ta kontakt</Button>
