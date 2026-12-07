@@ -47,6 +47,7 @@ export const viewport: Viewport = {
 const jsonLd = {
   "@context": "https://schema.org",
   "@type": "AccountingService",
+  "@id": `${SITE.url}/#organization`,
   name: SITE.name,
   legalName: SITE.name,
   url: SITE.url,

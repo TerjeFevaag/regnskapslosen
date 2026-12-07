@@ -1,6 +1,16 @@
 import type { Metadata } from "next";
 import { Container, PageHero } from "@/components/ui";
 import { ContactBand, ServicesGrid, Steps } from "@/components/sections";
+import { SITE } from "@/lib/site";
+
+const breadcrumbJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  itemListElement: [
+    { "@type": "ListItem", position: 1, name: "Hjem", item: SITE.url },
+    { "@type": "ListItem", position: 2, name: "Tjenester", item: `${SITE.url}/tjenester` },
+  ],
+};
 
 export const metadata: Metadata = {
   alternates: { canonical: "/tjenester" },
@@ -12,6 +22,10 @@ export const metadata: Metadata = {
 export default function Tjenester() {
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
+      />
       <PageHero
         title="Tjenester"
         eyebrow="Det vi gjør best"
