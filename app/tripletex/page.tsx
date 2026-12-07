@@ -32,7 +32,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "/tripletex" },
   title: "Tripletex-regnskapsfører for hele Norge",
   description:
-    "Sertifisert Tripletex-partner i Kristiansund. Vi setter opp systemet, fører regnskapet og er lett å nå i hverdagen – med en fast kontaktperson for din bedrift.",
+    "Sertifisert Tripletex-partner som betjener bedrifter i hele Norge. Vi setter opp systemet, fører regnskapet og er lett å nå i hverdagen – med en fast kontaktperson for din bedrift.",
 };
 
 const AREAS = [
