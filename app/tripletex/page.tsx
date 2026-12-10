@@ -40,9 +40,9 @@ const TRIPLETEX_FAQS = [
 
 export const metadata: Metadata = {
   alternates: { canonical: "/tripletex" },
-  title: "Tripletex-regnskapsfører for hele Norge",
+  title: "Tripletex-regnskapsfører – Sertifisert partner",
   description:
-    "Sertifisert Tripletex-partner som betjener bedrifter i hele Norge. Vi setter opp systemet, fører regnskapet og er lett å nå i hverdagen – med en fast kontaktperson for din bedrift.",
+    "Autorisert regnskapsfører og sertifisert Tripletex-partner for bedrifter i hele Norge. Vi setter opp systemet, fører løpende regnskap og gir deg full oversikt — med én fast kontaktperson.",
 };
 
 const AREAS = [
