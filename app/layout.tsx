@@ -44,7 +44,7 @@ export const viewport: Viewport = {
   initialScale: 1,
 };
 
-const jsonLd = {
+const organizationJsonLd = {
   "@context": "https://schema.org",
   "@type": "AccountingService",
   "@id": `${SITE.url}/#organization`,
@@ -85,7 +85,31 @@ const jsonLd = {
     opens: "08:00",
     closes: "16:00",
   },
+  knowsAbout: [
+    "Regnskapsføring",
+    "Lønn og lønnskjøring",
+    "Tripletex",
+    "Mva-meldinger og skattefrister",
+    "Årsregnskap og årsoppgjør",
+    "Selskapsetablering",
+    "Økonomisk rådgiving",
+    "Digitalisering av økonomirutiner",
+    "Controllertjenester",
+  ],
   ...(SITE.orgnr ? { taxID: SITE.orgnr } : {}),
+};
+
+const websiteJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "@id": `${SITE.url}/#website`,
+  url: SITE.url,
+  name: SITE.name,
+  inLanguage: "nb-NO",
+  publisher: {
+    "@type": "AccountingService",
+    "@id": `${SITE.url}/#organization`,
+  },
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
@@ -105,7 +129,11 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <CookieConsent />
         <script
           type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationJsonLd) }}
+        />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(websiteJsonLd) }}
         />
       </body>
     </html>
