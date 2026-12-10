@@ -4,7 +4,7 @@ import { ContactBand, History, TeamGrid } from "@/components/sections";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/om-oss" },
-  title: "Lokalt regnskapskontor siden 1974",
+  title: "Regnskapskontor i Kristiansund siden 1974",
   description:
     "Fire statsautoriserte regnskapsførere med kontor i Kristiansund. 100 % lokaleid, med røtter tilbake til 1974. Vi betjener bedrifter i hele Norge.",
 };
