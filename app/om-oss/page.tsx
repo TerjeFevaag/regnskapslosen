@@ -1,6 +1,29 @@
 import type { Metadata } from "next";
 import { Container, PageHero, Photo, SectionHeading } from "@/components/ui";
 import { ContactBand, History, TeamGrid } from "@/components/sections";
+import { SITE, TEAM } from "@/lib/site";
+
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Hjem", item: SITE.url },
+        { "@type": "ListItem", position: 2, name: "Om oss", item: `${SITE.url}/om-oss` },
+      ],
+    },
+    ...TEAM.map((member) => ({
+      "@type": "Person",
+      name: member.name,
+      jobTitle: member.role,
+      worksFor: {
+        "@type": "AccountingService",
+        "@id": `${SITE.url}/#organization`,
+      },
+    })),
+  ],
+};
 
 export const metadata: Metadata = {
   alternates: { canonical: "/om-oss" },
@@ -12,6 +35,10 @@ export const metadata: Metadata = {
 export default function OmOss() {
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+      />
       <PageHero
         title="Om oss"
         intro="Regnskapslosen AS er et 100 % lokaleid regnskapskontor med kontor i Kristiansund. Vi betjener bedrifter i hele Norge."
