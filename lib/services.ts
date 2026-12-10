@@ -41,7 +41,7 @@ export const SERVICES: Service[] = [
     ],
     forWho:
       "Bedrifter fra enkeltpersonforetak til aksjeselskap som vil ha et regnskap de kan stole på – og slippe å tenke på det til hverdag.",
-    image: { name: "radgivning-kunde", alt: "Regnskapsfører i møte med en kunde ved skrivebordet", position: "center" },
+    image: { name: "radgivning-kunde", alt: "Autorisert regnskapsfører fra Regnskapslosen i møte med bedriftskunde ved skrivebordet", position: "center" },
     teamMember: "team-grete-orsal",
     faqs: [
       { q: "Hva er grensen for mva-registrering?", a: "Du må registrere deg i Merverdiavgiftsregisteret når omsetningen de siste 12 månedene overstiger 50 000 kroner. Vi hjelper deg å vurdere når det er aktuelt og registrerer deg." },
@@ -155,7 +155,7 @@ export const SERVICES: Service[] = [
     ],
     forWho:
       "Bedrifter i vekst eller med kompleksitet som ikke kan forsvare en heltids økonomisjef – men trenger noen som holder den oversikten.",
-    image: { name: "kontor-kollegaer", alt: "Regnskapsfører og kollega ved skrivebordet", position: "center" },
+    image: { name: "kontor-kollegaer", alt: "Regnskapslosens controller-rådgiver og kollega samarbeider ved skrivebordet", position: "center" },
     teamMember: "team-anna-dillan",
     faqs: [
       { q: "Hva er forskjellen på regnskapsføring og controller-tjeneste?", a: "Regnskapsføring dokumenterer det som har skjedd: bilag, lønn, mva og årsoppgjør. Controller-tjenesten bruker tallene til å styre fremover: budsjett, likviditetsstyring, analyser og rapportering. De to utfyller hverandre godt.", link: { text: "Les mer om regnskapstjenesten →", href: "/tjenester/regnskap" } },
@@ -184,7 +184,7 @@ export const SERVICES: Service[] = [
     ],
     forWho:
       "Bedriftseiere som har spørsmål de ikke finner svaret på i regnskapet alene – lønnsuttaksstrategi, investeringer, ombygging eller vekstplaner.",
-    image: { name: "samtale-grete-jorunn", alt: "Rådgiver og kunde i et rolig en-til-en-møte", position: "center" },
+    image: { name: "samtale-grete-jorunn", alt: "Regnskapsfører fra Regnskapslosen i personlig rådgivingsmøte med bedriftseier", position: "center" },
     faqs: [
       { q: "Hva bør jeg ta i lønn fra AS-et mitt?", a: "Det er et av de vanligste rådgivingsspørsmålene, og det finnes ikke ett svar. Lønn gir deg pensjon via folketrygden og er fradragsberettiget i selskapet, men belastes trygdeavgift. Utbytte beskattes som kapitalinntekt uten trygdeavgift, men er ikke fradragsberettiget. Den optimale kombinasjonen avhenger av din inntekt, alder og selskapets økonomi. Vi regner på din situasjon." },
       { q: "Er det gunstig å kjøpe bil gjennom selskapet?", a: "Det avhenger av bruksmønsteret. Fordelsbeskatning av yrkesbil er høy og kan fort utslette fordelen for de fleste. For biler med mye yrkeskjøring kan det likevel lønne seg. Vi går gjennom tallene for deg før du bestemmer deg." },

@@ -224,13 +224,13 @@ export function OneToOne() {
           />
           <Photo
             name="samtale-grete-jorunn"
-            alt="To kolleger i en rolig en-til-en-samtale"
+            alt="Grete Ørsal og Jorunn Strømsvåg fra Regnskapslosen i en uformell kollegasamtale"
             sizes="(min-width: 1024px) 20vw, 40vw"
             className="aspect-square"
           />
           <Photo
             name="kontor-kollegaer"
-            alt="To kolleger ser på dokumenter sammen ved skrivebordet"
+            alt="To medarbeidere fra Regnskapslosen går gjennom regnskapsdokumenter ved skrivebordet"
             sizes="(min-width: 1024px) 20vw, 40vw"
             position="12% center"
             className="aspect-square"
@@ -270,9 +270,9 @@ export function OneToOne() {
 export function PhotoStrip() {
   const items = [
     { name: "gitte-kontor", alt: "Gitte Nilsen smiler ved skrivebordet sitt" },
-    { name: "mote-gjennomgang", alt: "Kolleger gjennomgår oppgaver sammen i møterommet" },
+    { name: "mote-gjennomgang", alt: "Regnskapslosen-teamet gjennomgår arbeidsoppgaver i møterommet på kontoret" },
     { name: "anna-kontor", alt: "Anna Dillan lener seg mot en dør og smiler" },
-    { name: "samarbeid-laptop", alt: "To kolleger jobber sammen foran en bærbar PC" },
+    { name: "samarbeid-laptop", alt: "To medarbeidere fra Regnskapslosen samarbeider foran laptop på kontoret" },
     { name: "jorunn-dor", alt: "Jorunn Strømsvåg ler ved en glassdør på kontoret" },
   ];
   return (
