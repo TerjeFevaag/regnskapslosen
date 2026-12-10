@@ -33,8 +33,9 @@ export default async function ServicePage({ params }: Props) {
       "@type": "Service",
       name: s.title,
       description: s.metaDescription,
-      areaServed: "Norge",
-      provider: { "@type": "AccountingService", name: SITE.name, url: SITE.url },
+      url: `${SITE.url}/tjenester/${s.slug}`,
+      areaServed: { "@type": "Country", name: "Norway" },
+      provider: { "@type": "AccountingService", "@id": `${SITE.url}/#organization` },
     },
     {
       "@context": "https://schema.org",

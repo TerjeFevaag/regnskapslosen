@@ -54,7 +54,12 @@ const jsonLd = {
   telephone: [SITE.phone, SITE.phone2],
   email: SITE.email,
   image: `${SITE.url}/brand/logo.png`,
-  logo: `${SITE.url}/brand/logo.png`,
+  logo: {
+    "@type": "ImageObject",
+    url: `${SITE.url}/brand/logo.png`,
+    width: 300,
+    height: 81,
+  },
   description:
     "Autorisert regnskapskontor i Kristiansund som betjener bedrifter i hele Norge. Vi tilbyr regnskap, lønn, digitalisering og økonomisk rådgiving – med en fast kontaktperson per kunde.",
   areaServed: {

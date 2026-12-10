@@ -3,6 +3,16 @@ import Image from "next/image";
 import { Container, PageHero, SectionHeading } from "@/components/ui";
 import { ContactBand, TripletexSection } from "@/components/sections";
 import { FaqSection } from "@/components/Faq";
+import { SITE } from "@/lib/site";
+
+const breadcrumbJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  itemListElement: [
+    { "@type": "ListItem", position: 1, name: "Hjem", item: SITE.url },
+    { "@type": "ListItem", position: 2, name: "Tripletex", item: `${SITE.url}/tripletex` },
+  ],
+};
 
 const TRIPLETEX_FAQS = [
   {
@@ -57,6 +67,10 @@ const AREAS = [
 export default function Tripletex() {
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
+      />
       <PageHero
         title="Tripletex"
         intro="Et smart, komplett og nettbasert økonomisystem som tilpasses behovene dine. Support er inkludert."

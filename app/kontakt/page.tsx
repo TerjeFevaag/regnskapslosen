@@ -4,6 +4,15 @@ import MapEmbed from "@/components/MapEmbed";
 import { Container, PageHero } from "@/components/ui";
 import { SITE } from "@/lib/site";
 
+const breadcrumbJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  itemListElement: [
+    { "@type": "ListItem", position: 1, name: "Hjem", item: SITE.url },
+    { "@type": "ListItem", position: 2, name: "Kontakt", item: `${SITE.url}/kontakt` },
+  ],
+};
+
 export const metadata: Metadata = {
   alternates: { canonical: "/kontakt" },
   title: "Kontakt regnskapsfører i Kristiansund",
@@ -15,6 +24,10 @@ export default function Kontakt() {
   const mapQuery = `${SITE.street}, ${SITE.postcode} ${SITE.city}`;
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
+      />
       <PageHero
         title="Kontakt oss"
         eyebrow="Vi hører gjerne fra deg"

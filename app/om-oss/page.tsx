@@ -17,6 +17,7 @@ const jsonLd = {
       "@type": "Person",
       name: member.name,
       jobTitle: member.role,
+      image: `${SITE.url}/images/${member.image}.webp`,
       worksFor: {
         "@type": "AccountingService",
         "@id": `${SITE.url}/#organization`,
